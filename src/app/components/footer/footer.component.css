@@ -1,12 +1,12 @@
 .footer {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    align-items: center;
-    background-color: dimgrey;
-    border-radius: 8px;
-    color: white;  
-    margin-top: 5px;
-    bottom: 0;
-    /* Bordes redondeados */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  background-color: rgba(24, 24, 24, 0.92);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: #e6e6e6;
+  margin-top: 24px;
+  padding: 6px 16px;
+  text-align: center;
 }

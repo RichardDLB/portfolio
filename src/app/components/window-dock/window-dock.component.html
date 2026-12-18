@@ -1,0 +1,18 @@
+<!-- Dock flotante inferior: solo aparece si el usuario minimizó alguna ventana con — -->
+<aside class="window-dock" *ngIf="minimizedWindows().length > 0" aria-label="Ventanas minimizadas en miniatura">
+  <span class="dock-label">Minimizadas:</span>
+
+  <div class="dock-items">
+    <button type="button" class="mini-window" *ngFor="let win of minimizedWindows()" (click)="restoreWindow(win)"
+      [attr.aria-label]="'Restaurar ventana ' + win.title" title="Clic para restaurar">
+      <span class="mini-titlebar">
+        <span class="mini-title">C:\_ {{ win.title }}</span>
+        <span class="mini-restore" aria-hidden="true">□</span>
+      </span>
+      <span class="mini-preview">
+        <span class="mini-cmd">{{ win.commandHint }}</span>
+        <span class="mini-action">Abrir ↗</span>
+      </span>
+    </button>
+  </div>
+</aside>

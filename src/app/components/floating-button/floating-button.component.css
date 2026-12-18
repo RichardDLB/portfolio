@@ -13,9 +13,11 @@
     /* Asegura que esté por encima de otros elementos */
     margin-bottom: 63px;
     margin-left: -3px;
+    pointer-events: none;
 }
 
 .upButton {
+    pointer-events: auto;
     font-family: monospace;
     background-color: #4CAF50;
     /* Color de fondo */

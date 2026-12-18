@@ -1,22 +1,40 @@
-<section class="sectionContacto" id="sectionContacto">
-    <h2 class="titleContacto">Contacto</h2>
-    <div class="contenidoContacto">
-        <form class="formContacto" (ngSubmit)="sendEmail()" #contactForm="ngForm">
-            <div>
-                <label for="name">Nombre:</label>
-                <input type="text" class="item-form" name="from_name" [(ngModel)]="formData.name" required>
-            </div>
-            <div>
-                <label for="email">Correo:</label>
-                <input type="email" class="item-form" name="from_email" [(ngModel)]="formData.email" required>
-            </div>
-            <div>
-                <label for="message">Mensaje:</label>
-                <textarea class="item-form" id="message" name="message" [(ngModel)]="formData.message"
-                    required></textarea>
-            </div>
-            <button type="submit" class="button-send" [disabled]="!contactForm.form.valid">ENVIAR</button>
-            <button type="reset" class="button-send">BORRAR</button>
-        </form>
-    </div>
-</section>
+<!-- Ventana interactiva estilo Símbolo del sistema para Contacto -->
+<app-terminal-window windowId="sectionContacto" tabTitle="Contacto" commandHint="C:\> contacto">
+  <div class="contacto-header">
+    <h2 class="terminal-title" style="--title-width: 8.6ch; --steps: 8;">Contacto</h2>
+  </div>
+
+  <div class="contenidoContacto">
+    <form class="formContacto" (ngSubmit)="sendEmail(contactForm)" #contactForm="ngForm" novalidate>
+      <div class="form-group">
+        <label for="name">Nombre:</label>
+        <input type="text" id="name" class="item-form" name="from_name" [(ngModel)]="formData.name"
+          placeholder="Tu nombre" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Correo:</label>
+        <input type="email" id="email" class="item-form" name="from_email" [(ngModel)]="formData.email"
+          placeholder="tu@correo.com" required email>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Mensaje:</label>
+        <textarea class="item-form" id="message" name="message" rows="4" [(ngModel)]="formData.message"
+          placeholder="Escribí tu consulta..." required></textarea>
+      </div>
+
+      <div class="form-feedback" *ngIf="feedbackType" [class.is-success]="feedbackType === 'success'"
+        [class.is-error]="feedbackType === 'error'" role="status" aria-live="polite">
+        {{ feedbackMessage }}
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="button-send" [disabled]="!contactForm.form.valid || isSending">
+          {{ isSending ? 'ENVIANDO...' : 'ENVIAR' }}
+        </button>
+        <button type="reset" class="button-send button-reset" (click)="clearFeedback()">BORRAR</button>
+      </div>
+    </form>
+  </div>
+</app-terminal-window>

@@ -1,105 +1,129 @@
-/*CONTACTO*/
-.sectionContacto {
-    background-image: url(../../../assets/img/fondoDos.jpg);
-    background-size: cover;
-    display: flex;
-    flex-direction: column;
-    margin-top: 5px;
-    background-color: dimgrey;
-    color: white;
-    justify-content: space-around;
-    background-color: dimgrey;
-    border-radius: 8px;
-    font-size: 200%;
-    font-family: monospace;
-}
+/* ==========================================================================
+   Sección Contacto dentro de <app-terminal-window>
+   Formulario estilo consola limpio, legible y responsivo sobre #0c0c0c.
+   ========================================================================== */
 
-@media (max-width: 1200px) {
-    .sectionContacto {
-        font-size: 200%;
-        padding-top: 5%;
-    }
-}
-
-.titleContacto {
-    color: #45a049;
-    white-space: nowrap;
-    border-right: 4px solid;
-    width: 8ch;
-    /* Ajusta el ancho según el texto */
-    overflow: hidden;
-    /* Oculta el texto que se desborda */
-    animation: typingContacto 6s steps(8) infinite, blinkContacto .5s infinite step-end;
-    margin-top: 7%;
-    margin-left: 5%;
-}
-
-@keyframes typingContacto {
-    0% {
-        width: 0;
-        /* Comienza con el texto oculto */
-    }
-
-    50% {
-        width: 8ch;
-        /* Muestra el texto completo */
-    }
-
-    80% {
-        width: 8ch;
-        /* Mantiene el texto completo (pausa) */
-    }
-
-    100% {
-        width: 0;
-        /* Oculta el texto nuevamente */
-    }
-}
-
-@keyframes blinkContacto {
-    50% {
-        border-color: transparent;
-    }
-
+.contacto-header {
+  margin: 0 46px 20px 46px;
 }
 
 .contenidoContacto {
-    position: relative;
-    overflow: hidden;
-}
-
-.item-contacto {
-    min-width: 100%;
-    box-sizing: border-box;
-    padding-right: 50px;
-    padding-left: 50px;
+  padding: 0 46px;
 }
 
 .formContacto {
-    padding: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 15px;
+  color: #4caf50;
+  font-weight: 600;
 }
 
 .item-form {
-    width: 100%;
-    /* Ocupa el 50% del ancho de su contenedor */
-    padding: 10px;
-    /* Añade un poco de espacio interno */
-    font-size: 16px;
-    /* Tamaño de la fuente */
-    box-sizing: border-box;
-    /* Incluye el padding en el ancho total */
+  width: 100%;
+  padding: 11px 13px;
+  font-family: monospace;
+  font-size: 15px;
+  color: #f2f2f2;
+  background-color: #161616;
+  border: 1px solid #353535;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.item-form:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.22);
+}
+
+.item-form::placeholder {
+  color: #7c7c7c;
+}
+
+textarea.item-form {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.form-feedback {
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.form-feedback.is-success {
+  background-color: rgba(76, 175, 80, 0.14);
+  border: 1px solid #45a049;
+  color: #81c784;
+}
+
+.form-feedback.is-error {
+  background-color: rgba(196, 43, 28, 0.16);
+  border: 1px solid #c42b1c;
+  color: #ff9c92;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
 }
 
 .button-send {
-    margin-right: 10px;
-    padding: 10px 20px; /* Espaciado interno */
-    border-radius: 5px; /* Bordes redondeados */
-    font-size: 16px; /* Tamaño de la fuente */
-    cursor: pointer; /* Cambia el cursor a una mano */
-    transition: background-color 0.3s ease; /* Transición suave */    
+  padding: 10px 22px;
+  border-radius: 6px;
+  border: 1px solid #45a049;
+  background-color: #45a049;
+  color: #ffffff;
+  font-family: monospace;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
 }
 
-/* Cambia el color del botón al pasar el cursor */
-.button-send:hover {
-    background-color: #45a049; /* Color verde */
+.button-send:hover:not(:disabled) {
+  background-color: #4caf50;
+  border-color: #4caf50;
+}
+
+.button-send:disabled {
+  background-color: #2f2f2f;
+  color: #b8b8b8;
+  border-color: #4a4a4a;
+  cursor: not-allowed;
+}
+
+.button-reset {
+  background-color: transparent;
+  border-color: #4a4a4a;
+  color: #e0e0e0;
+}
+
+.button-reset:hover {
+  background-color: #222222;
+  border-color: #777777;
+}
+
+@media (max-width: 640px) {
+  .contacto-header {
+    margin: 0 8px 16px 8px;
+  }
+
+  .contenidoContacto {
+    padding: 0 8px;
+  }
 }

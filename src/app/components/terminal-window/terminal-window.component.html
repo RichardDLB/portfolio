@@ -1,0 +1,63 @@
+<!-- Contenedor con id de ancla siempre presente para reabrir desde el Navbar -->
+<section [id]="windowId" class="terminal-wrapper" [class.is-maximized]="state === 'maximized'"
+  [class.is-hidden]="isHidden">
+
+  <!-- Se usa [hidden] en vez de *ngIf para preservar el estado interno (ej. slide activo) sin re-renderizar -->
+  <div class="terminal-window" [hidden]="isHidden">
+    <!-- Barra superior estilo Windows Terminal / Símbolo del sistema -->
+    <div class="terminal-titlebar" (dblclick)="onToggleMaximize()">
+      <div class="terminal-tabs">
+        <div class="terminal-tab" [attr.title]="tabTitle">
+          <!-- Icono liviano de consola en SVG inline (0 KB de red) -->
+          <svg class="tab-icon" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
+            <rect x="1" y="2" width="14" height="12" rx="1.5" fill="#111111" stroke="#9e9e9e" stroke-width="1.2" />
+            <path d="M4 6.5L6.5 8.5L4 10.5" fill="none" stroke="#f3f3f3" stroke-width="1.3" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <line x1="8" y1="10.5" x2="11.5" y2="10.5" stroke="#45a049" stroke-width="1.4" stroke-linecap="round" />
+          </svg>
+          <span class="tab-label">Símbolo del sistema — {{ tabTitle }}</span>
+          <button type="button" class="tab-close" (click)="onClose()" [attr.aria-label]="'Cerrar ' + tabTitle"
+            title="Cerrar ventana">×</button>
+        </div>
+      </div>
+
+      <!-- Controles de ventana: Minimizar al dock, Maximizar/Restaurar, Cerrar -->
+      <div class="window-controls">
+        <button type="button" class="win-btn" (click)="onMinimize()"
+          [attr.aria-label]="'Minimizar ' + tabTitle" title="Minimizar a la barra inferior">
+          <svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true">
+            <line x1="1.5" y1="6" x2="10.5" y2="6" stroke="currentColor" stroke-width="1.3" />
+          </svg>
+        </button>
+
+        <button type="button" class="win-btn" (click)="onToggleMaximize()"
+          [attr.aria-label]="state === 'maximized' ? 'Restaurar tamaño de ' + tabTitle : 'Maximizar ' + tabTitle"
+          [title]="state === 'maximized' ? 'Restaurar tamaño' : 'Maximizar'">
+          <!-- Icono restaurar (doble cuadro) cuando está maximizada -->
+          <svg *ngIf="state === 'maximized'" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true">
+            <path d="M3.5 3.5V1.8H10.2V8.5H8.5" fill="none" stroke="currentColor" stroke-width="1.2" />
+            <rect x="1.8" y="3.5" width="6.7" height="6.7" fill="none" stroke="currentColor" stroke-width="1.2" />
+          </svg>
+          <!-- Icono maximizar (un cuadro) en tamaño normal -->
+          <svg *ngIf="state !== 'maximized'" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true">
+            <rect x="1.8" y="1.8" width="8.4" height="8.4" fill="none" stroke="currentColor" stroke-width="1.2" />
+          </svg>
+        </button>
+
+        <button type="button" class="win-btn win-btn-close" (click)="onClose()"
+          [attr.aria-label]="'Cerrar ' + tabTitle" title="Cerrar (reabrir desde el menú superior)">
+          <svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true">
+            <line x1="2" y1="2" x2="10" y2="10" stroke="currentColor" stroke-width="1.3" />
+            <line x1="10" y1="2" x2="2" y2="10" stroke="currentColor" stroke-width="1.3" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Cuerpo de la consola -->
+    <div class="terminal-body">
+      <ng-content></ng-content>
+    </div>
+  </div>
+
+</section>

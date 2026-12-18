@@ -1,0 +1,120 @@
+/* ==========================================================================
+   Dock inferior de ventanas cerradas en miniatura
+   Posicionado abajo a la izquierda/centro para no chocarse con el botón ↑.
+   ========================================================================== */
+
+.window-dock {
+  position: fixed;
+  left: 14px;
+  bottom: 14px;
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: calc(100vw - 88px);
+  padding: 8px 12px;
+  background: rgba(24, 24, 24, 0.94);
+  backdrop-filter: blur(8px);
+  border: 1px solid #3c3c3c;
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  overflow-x: auto;
+}
+
+.dock-label {
+  font-family: monospace;
+  font-size: 12px;
+  color: #a8a8a8;
+  white-space: nowrap;
+}
+
+.dock-items {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Tarjeta en miniatura simulando la ventana de consola */
+.mini-window {
+  display: flex;
+  flex-direction: column;
+  width: 176px;
+  padding: 0;
+  background-color: #0c0c0c;
+  border: 1px solid #45a049;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  text-align: left;
+  color: #f2f2f2;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.mini-window:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(76, 175, 80, 0.28);
+}
+
+.mini-titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 7px;
+  background-color: #202020;
+  border-bottom: 1px solid #323232;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: #efefef;
+}
+
+.mini-title {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mini-restore {
+  color: #4caf50;
+  font-size: 11px;
+  margin-left: 6px;
+}
+
+.mini-preview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 7px 8px;
+  font-family: monospace;
+  font-size: 11px;
+}
+
+.mini-cmd {
+  color: #4caf50;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mini-action {
+  color: #d4d4d4;
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .window-dock {
+    left: 10px;
+    bottom: 10px;
+    max-width: calc(100vw - 74px);
+    padding: 6px 8px;
+  }
+
+  .dock-label {
+    display: none;
+  }
+
+  .mini-window {
+    width: 152px;
+  }
+}

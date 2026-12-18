@@ -1,171 +1,213 @@
-/* NAVBAR */
-nav {
-  display: flex;
-}
+/* ==========================================================================
+   Barra de navegación principal (fija en escritorio y compacta + hamburguesa en móvil)
+   ========================================================================== */
 
 .containerNav {
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
   align-items: center;
-  background-color: dimgrey;
-  border-radius: 8px;
+  gap: 20px;
+  padding: 10px 24px;
+  background-color: rgba(26, 26, 26, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0 0 10px 10px;
   position: fixed;
-  /* Fija la barra de navegación */
-  left: 0;
-  /* La coloca en la parte izquierda */
-  width: 98.8%;
-  /* Ocupa ancho de la pantalla */
+  top: 0;
+  left: 8px;
+  right: 8px;
+  width: auto;
+  box-sizing: border-box;
   z-index: 1000;
-  /* Asegura que esté por encima de otros elementos */
-  margin-left: 8px;
 }
 
-/* Media queries para ajustar la posición en pantallas más angostas */
-@media (max-width: 1200px) {
-  .containerNav {
-    flex-direction: column;
-    position: inherit;
-    /* Fija la barra de navegación */
-    justify-content: center;
-    align-items: center;
-  }
+.navHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
 }
 
-@media (max-width: 1200px) {
-  .listNav {
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-
-  }
-}
-
-.logo a {
+/* Logo estilo etiqueta de código */
+.logoLink {
+  display: flex;
+  flex-direction: column;
   text-decoration: none;
-  /* Elimina la subrayado del enlace */
-  color: inherit;
-  /* Hereda el color del contenedor */
+  color: #ffffff;
+  font-family: monospace;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.05;
+  transition: color 0.2s ease;
 }
 
-.logo h1 {
-  color: white;
+.logoLine2 {
+  padding-left: 24px;
+  color: #4caf50;
 }
 
-.logo a:hover h1 {
-  color: #4CAF50;
+.logoLink:hover .logoLine1,
+.logoLink:hover .logoLine2 {
+  color: #4caf50;
 }
 
+/* Botón hamburguesa (oculto en escritorio) */
+.hamburgerBtn {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.hamburgerBtn .bar {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: #ffffff;
+  border-radius: 2px;
+  transition: transform 0.22s ease, opacity 0.22s ease;
+}
+
+.hamburgerBtn[aria-expanded='true'] .bar:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.hamburgerBtn[aria-expanded='true'] .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburgerBtn[aria-expanded='true'] .bar:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Contenedor de enlaces y acciones */
 .listNav {
   display: flex;
-  gap: 20px;
   align-items: center;
+  justify-content: flex-end;
+  gap: 24px;
+  flex: 1;
 }
 
-.listNav a {
+.navLinksGroup {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.navSectionLink {
   text-decoration: none;
-  color: white;
+  color: #f2f2f2;
+  font-size: 17px;
+  font-weight: 700;
+  padding: 6px 2px;
+  transition: color 0.2s ease;
 }
 
-.listNav a:hover h2 {
-  color: #4CAF50;
+.navSectionLink:hover {
+  color: #4caf50;
 }
 
+.navActionsGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navSocials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 4px;
+}
+
+.iconLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  padding: 4px;
+  border-radius: 6px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.iconLink:hover {
+  color: #4caf50;
+  transform: translateY(-1px);
+}
+
+.descargarCV,
 .logginButton {
   font-family: monospace;
-  background-color: #4CAF50;
-  /* Color de fondo */
+  background-color: #4caf50;
   border: none;
-  /* Sin borde */
-  color: white;
-  /* Color del texto */
-  padding: 15px 32px;
-  /* Espaciado interior */
+  color: #ffffff;
+  padding: 10px 16px;
   text-align: center;
-  /* Alineación del texto */
   text-decoration: none;
-  /* Sin subrayado */
-  display: inline-block;
-  /* Mostrar en línea */
-  font-size: 16px;
-  /* Tamaño de la fuente */
-  margin: 4px 2px;
-  /* Margen exterior */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
   cursor: pointer;
-  /* Cambiar cursor al pasar sobre el botón */
   border-radius: 8px;
-  /* Bordes redondeados */
-  transition: background-color 0.3s;
-  /* Transición para el cambio de color */
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
 }
 
+.descargarCV:hover,
 .logginButton:hover {
   background-color: #45a049;
-  /* Color de fondo al pasar el cursor */
 }
 
-.descargarCV {
-  font-family: monospace;
-  background-color: #4CAF50;
-  /* Color de fondo */
-  border: none;
-  /* Sin borde */
-  color: white;
-  /* Color del texto */
-  padding: 15px 10px;
-  /* Espaciado interior */
-  text-align: center;
-  /* Alineación del texto */
-  text-decoration: none;
-  /* Sin subrayado */
-  display: inline-block;
-  /* Mostrar en línea */
-  font-size: 16px;
-  /* Tamaño de la fuente */
-  margin: 4px 2px;
-  /* Margen exterior */
-  cursor: pointer;
-  /* Cambiar cursor al pasar sobre el botón */
-  border-radius: 8px;
-  /* Bordes redondeados */
-  transition: background-color 0.3s;
-  /* Transición para el cambio de color */
-}
-
-.descargarCV:hover {
-  background-color: #45a049;
-  /* Color de fondo al pasar el cursor */
-}
-
-
-/* modal */
+/* ==========================================================================
+   Modal de descarga de CV
+   ========================================================================== */
 
 .modalBackdrop {
   position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  background: rgba(0, 0, 0, 0.6);
+  inset: 0;
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(4px);
   display: flex;
   justify-content: center;
   align-items: center;
+  padding: 16px;
   z-index: 2000;
 }
 
 .modal {
-  background: #2b2b2b;
-  padding: 30px;
+  background: #1a1a1a;
+  border: 1px solid #383838;
+  padding: 28px 24px;
   border-radius: 12px;
   text-align: center;
-  color: white;
-  min-width: 300px;
+  color: #ffffff;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+}
+
+.modal h2 {
+  margin: 0 0 18px 0;
+  font-size: 18px;
+  line-height: 1.4;
 }
 
 .modalButtons {
   display: flex;
   justify-content: center;
-  gap: 20px;
-  margin: 20px 0;
+  gap: 14px;
+  margin-bottom: 18px;
 }
 
 .modalButtons button {
@@ -174,8 +216,10 @@ nav {
   border: none;
   cursor: pointer;
   font-family: monospace;
-  background-color: #4CAF50;
-  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  background-color: #4caf50;
+  color: #ffffff;
 }
 
 .modalButtons button:hover {
@@ -184,19 +228,94 @@ nav {
 
 .closeBtn {
   background: transparent;
-  border: 1px solid white;
-  color: white;
-  padding: 6px 14px;
+  border: 1px solid #666666;
+  color: #e0e0e0;
+  padding: 7px 16px;
   border-radius: 6px;
+  font-family: monospace;
   cursor: pointer;
 }
 
-/* iconos */
-
-.icon {
-  width: 32px;
-  height: 32px;
-  fill: white;
-  transition: fill 0.3s;
+.closeBtn:hover {
+  border-color: #ffffff;
+  color: #ffffff;
 }
 
+/* ==========================================================================
+   Responsive Móvil / Tablet (<= 1024px) — Barra fija compacta + Hamburguesa
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .containerNav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    left: 0;
+    right: 0;
+    padding: 10px 16px;
+    border-radius: 0;
+  }
+
+  .navHeader {
+    width: 100%;
+  }
+
+  .logoLink {
+    flex-direction: row;
+    gap: 6px;
+    font-size: 19px;
+  }
+
+  .logoLine2 {
+    padding-left: 0;
+  }
+
+  .hamburgerBtn {
+    display: inline-flex;
+  }
+
+  .listNav {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    padding: 16px 0 10px 0;
+    margin-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .listNav.is-open {
+    display: flex;
+  }
+
+  .navLinksGroup {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
+  .navSectionLink {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: rgba(255, 255, 255, 0.04);
+  }
+
+  .navSectionLink:hover {
+    background-color: rgba(76, 175, 80, 0.14);
+  }
+
+  .navActionsGroup {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .descargarCV,
+  .logginButton {
+    flex: 1;
+    min-width: 110px;
+  }
+}

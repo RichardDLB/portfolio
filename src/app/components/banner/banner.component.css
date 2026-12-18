@@ -1,100 +1,130 @@
-/* BANNER */
+/* ==========================================================================
+   Banner principal sobre el fondo espacial global (sin imagen pesada)
+   Alineado con el ancho estructural de las ventanas (1360px).
+   ========================================================================== */
+
 .sectionBanner {
-    background-image: url(../../../assets/img/fondoDos.jpg);
-    background-size: cover;
-    display: flex;
-    margin-top: 90px;
-    color: white;
-    justify-content: space-around;
-    border-radius: 8px;
-    font-size: 250%;
-}
-
-@media (max-width: 1200px) {
-    .sectionBanner {
-        margin-top: 5px;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-    }  
-
-}
-
-@media (max-width: 600px) {
-    .sectionBanner {
-        margin-top: 5px;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-    }
-
-    .containerText {
-        padding-top: 10%;
-        margin-bottom: -10%;
-        font-size: 50%;
-    }
-
-    .containerAnimatedText {
-        font-size: 50%;
-    }
-
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: min(1360px, calc(100% - 24px));
+  margin: 94px auto 24px auto;
+  padding: 28px 24px;
+  box-sizing: border-box;
+  scroll-margin-top: 96px;
+  color: #f8fafc;
+  font-size: 250%;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.85);
 }
 
 .container1 {
-    display: block;
-    width: 50%;
+  display: block;
+  width: 48%;
 }
 
 .containerText {
-    margin-left: 10%;
-    margin-top: 20%;
+  margin-left: 6%;
+  margin-top: 4%;
 }
 
 .containerText h1 {
-    color: #4CAF50;
+  color: #4caf50;
+  margin-bottom: 10px;
 }
 
 .containerAnimatedText {
-    margin-top: -5%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  margin-top: -2%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 1.5em;
 }
 
 .container2 {
-    padding: 3%;
-    width: 50%;
-    justify-content: center;
-    align-items: center;
+  padding: 2% 3%;
+  width: 52%;
+  box-sizing: border-box;
 }
 
-/* Animación de máquina de escribir */
+.container2 h6 {
+  margin: 0;
+  line-height: 1.55;
+  font-weight: 500;
+  color: #e6edf3;
+}
+
+/* Animación de máquina de escribir del subtítulo principal */
 #animatedText {
-    white-space: nowrap;
-    /* Evita que el texto se divida en varias líneas */
-    overflow: hidden;
-    /* Oculta el texto que excede el ancho */
-    border-right: 4px solid;
-    /* Crea el efecto de cursor */
-    display: inline;
-    /* Permite que el ancho se ajuste al contenido */
-    width: 0;
-    /* Inicia con ancho 0 para el efecto de escritura */
-    animation: typing 4s steps(40, end) forwards, blink 0.75s step-end infinite;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 4px solid #4caf50;
+  display: inline;
+  width: 0;
+  animation: typing 4s steps(40, end) forwards, blink 0.75s step-end infinite;
 }
 
 @keyframes typing {
-    from {
-        width: 0;
-    }
+  from {
+    width: 0;
+  }
 
-    to {
-        width: 100%;
-    }
+  to {
+    width: 100%;
+  }
 }
 
 @keyframes blink {
-    50% {
-        border-color: transparent;
-    }
+  50% {
+    border-color: transparent;
+  }
+}
+
+@media (max-width: 1200px) {
+  .sectionBanner {
+    margin: 82px auto 16px auto;
+    padding: 20px 16px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .container1,
+  .container2 {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .containerText {
+    margin-left: 0;
+    margin-top: 12px;
+    text-align: center;
+  }
+
+  .container2 {
+    padding: 16px 16px 24px 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .sectionBanner {
+    max-width: calc(100% - 16px);
+    padding: 14px 10px;
+  }
+
+  .containerText {
+    padding-top: 4%;
+    margin-bottom: 0;
+    font-size: 50%;
+  }
+
+  .containerAnimatedText {
+    margin-top: 0;
+    font-size: 50%;
+  }
+
+  .container2 {
+    padding: 14px 8px 20px 8px;
+  }
 }

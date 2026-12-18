@@ -1,18 +1,28 @@
-<section class="sectionProyectos" id="sectionProyectos">
-    <h2 class="titleProyectos">Proyectos</h2>
-    <div class="contenidoProyectos">
-        <div class="carousel-container-proyectos">
-            <!-- Elementos del carrusel -->
-            <div *ngFor="let itemProyectos of carouselItemsProyectos; let i = index" class="carousel-item-proyectos"
-                [class.active]="i === currentIndexProyectos"
-                [ngStyle]="{ 'transform': 'translateX(' + (-currentIndexProyectos * 100) + '%)' }">
-                <h3>{{ itemProyectos.title }}</h3>
-                <p>{{ itemProyectos.institution }}</p>
-                <a href="{{ itemProyectos.page }}" target="_blank">{{ itemProyectos.page }}</a>
-                <h5>{{ itemProyectos.description }}</h5>
-            </div>
-        </div>
-        <button class="prev-proyectos" (click)="moveCarouselProyectos(-1)">&#10094;</button>
-        <button class="next-proyectos" (click)="moveCarouselProyectos(1)">&#10095;</button>
+<!-- Ventana interactiva estilo Símbolo del sistema para Proyectos -->
+<app-terminal-window windowId="sectionProyectos" tabTitle="Proyectos" commandHint="C:\> proyectos">
+  <div class="proyectos-header">
+    <h2 class="terminal-title" style="--title-width: 9.6ch; --steps: 9;">Proyectos</h2>
+    <span class="slide-counter" aria-live="polite">
+      {{ currentIndexProyectos + 1 }} / {{ carouselItemsProyectos.length }}
+    </span>
+  </div>
+
+  <div class="contenidoProyectos">
+    <div class="carousel-container-proyectos">
+      <article *ngFor="let itemProyectos of carouselItemsProyectos; let i = index" class="carousel-item-proyectos"
+        [class.active]="i === currentIndexProyectos"
+        [ngStyle]="{ transform: 'translateX(' + (-currentIndexProyectos * 100) + '%)' }">
+        <h3>{{ itemProyectos.title }}</h3>
+        <p class="proy-institution">{{ itemProyectos.institution }}</p>
+        <a *ngIf="itemProyectos.page" class="proy-link" [href]="itemProyectos.page" target="_blank"
+          rel="noopener noreferrer">{{ itemProyectos.page }} ↗</a>
+        <p class="proy-description">{{ itemProyectos.description }}</p>
+      </article>
     </div>
-</section>
+
+    <button type="button" class="prev-proyectos" (click)="moveCarouselProyectos(-1)"
+      aria-label="Proyecto anterior">&#10094;</button>
+    <button type="button" class="next-proyectos" (click)="moveCarouselProyectos(1)"
+      aria-label="Proyecto siguiente">&#10095;</button>
+  </div>
+</app-terminal-window>

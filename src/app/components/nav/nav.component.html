@@ -1,60 +1,81 @@
-<nav>
+<nav aria-label="Navegación principal">
   <div class="containerNav">
-    <div class="logo">
-      <a href="">
-        <h1>&lt;Richard</h1>
-        <h1 style="margin-top: -25%; padding-left: 35%;">Lopez/&gt;</h1>
-      </a>
-    </div>
-    <div class="listNav">
-      <div><a href="https://www.linkedin.com/in/richarddlb/" target="_blank" class="iconLink">
-          <svg width="32" height="32" viewBox="0 0 24 24" class="icon">
-            <path fill="currentColor"
-              d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8h5v16H0zM8 8h4.8v2.2h.1c.7-1.3 2.4-2.7 5-2.7C22.4 7.5 24 10.4 24 15.1V24h-5v-7.8c0-1.9 0-4.4-2.7-4.4-2.7 0-3.1 2.1-3.1 4.2V24H8z" />
-          </svg>
-
-        </a></div>
-      <div><a href="https://github.com/RichardDLB" target="_blank" class="iconLink">
-          <svg class="icon" viewBox="0 0 24 24" aria-label="GitHub">
-            <path fill="currentColor"
-              d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.2-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1.6 2.2 2.9 1.6.1-.7.4-1.2.7-1.5-2.5-.3-5.1-1.3-5.1-5.7 0-1.3.5-2.3 1.1-3.1-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.7.8 1.1 1.8 1.1 3.1 0 4.4-2.6 5.4-5.1 5.7.4.4.8 1 .8 2.1v3c0 .4.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z" />
-          </svg>
+    <div class="navHeader">
+      <div class="logo">
+        <a href="#sectionBanner" class="logoLink" (click)="scrollToSection('sectionBanner', $event)"
+          aria-label="Richard López — Ir al inicio">
+          <span class="logoLine1">&lt;Richard</span>
+          <span class="logoLine2">López/&gt;</span>
         </a>
       </div>
-      <div><a href="#sectionEstudios">
-          <h2>Estudios</h2>
-        </a></div>
-      <div><a href="#sectionExperiencia">
-          <h2>Experiencia</h2>
-        </a></div>
-      <div><a href="#sectionProyectos">
-          <h2>Proyectos</h2>
-        </a></div>
-      <div><a href="#sectionContacto">
-          <h2>Contacto</h2>
-        </a></div>
-      <button class="descargarCV" (click)="openCvModal()">
-        📥CV
-      </button>
 
-      <a href="https://api.whatsapp.com/send/?phone=541136199072" target="_blank"><button class="logginButton"
-          routerLink="/">WhatsApp</button></a>
+      <!-- Botón hamburguesa visible solo en móvil/tablet (<= 1024px) -->
+      <button type="button" class="hamburgerBtn" (click)="toggleMobileMenu()" [attr.aria-expanded]="mobileMenuOpen"
+        aria-controls="nav-menu-list" [attr.aria-label]="mobileMenuOpen ? 'Cerrar menú' : 'Abrir menú'">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+
+    <div id="nav-menu-list" class="listNav" [class.is-open]="mobileMenuOpen">
+      <div class="navLinksGroup">
+        <a href="#sectionEstudios" class="navSectionLink" (click)="scrollToSection('sectionEstudios', $event)">
+          Estudios
+        </a>
+        <a href="#sectionExperiencia" class="navSectionLink" (click)="scrollToSection('sectionExperiencia', $event)">
+          Experiencia
+        </a>
+        <a href="#sectionProyectos" class="navSectionLink" (click)="scrollToSection('sectionProyectos', $event)">
+          Proyectos
+        </a>
+        <a href="#sectionContacto" class="navSectionLink" (click)="scrollToSection('sectionContacto', $event)">
+          Contacto
+        </a>
+      </div>
+
+      <div class="navActionsGroup">
+        <div class="navSocials">
+          <a href="https://www.linkedin.com/in/richarddlb/" target="_blank" rel="noopener noreferrer" class="iconLink"
+            aria-label="LinkedIn de Richard López" title="LinkedIn" (click)="closeMobileMenu()">
+            <svg width="26" height="26" viewBox="0 0 24 24" class="icon" aria-hidden="true">
+              <path fill="currentColor"
+                d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8h5v16H0zM8 8h4.8v2.2h.1c.7-1.3 2.4-2.7 5-2.7C22.4 7.5 24 10.4 24 15.1V24h-5v-7.8c0-1.9 0-4.4-2.7-4.4-2.7 0-3.1 2.1-3.1 4.2V24H8z" />
+            </svg>
+          </a>
+          <a href="https://github.com/RichardDLB" target="_blank" rel="noopener noreferrer" class="iconLink"
+            aria-label="GitHub de Richard López" title="GitHub" (click)="closeMobileMenu()">
+            <svg width="26" height="26" viewBox="0 0 24 24" class="icon" aria-hidden="true">
+              <path fill="currentColor"
+                d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.2-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1.6 2.2 2.9 1.6.1-.7.4-1.2.7-1.5-2.5-.3-5.1-1.3-5.1-5.7 0-1.3.5-2.3 1.1-3.1-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.7.8 1.1 1.8 1.1 3.1 0 4.4-2.6 5.4-5.1 5.7.4.4.8 1 .8 2.1v3c0 .4.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z" />
+            </svg>
+          </a>
+        </div>
+
+        <button type="button" class="descargarCV" (click)="openCvModal()">
+          📥 CV
+        </button>
+
+        <a href="https://wa.me/5491136199072" target="_blank" rel="noopener noreferrer" class="logginButton"
+          (click)="closeMobileMenu()">
+          WhatsApp
+        </a>
+      </div>
     </div>
   </div>
 </nav>
 
-
-<!-- modal -->
-
-<div class="modalBackdrop" *ngIf="showCvModal">
-  <div class="modal">
-    <h2>¿En qué idioma te gustaría descargar el CV?</h2>
+<!-- Modal de selección de idioma para descarga de CV -->
+<div class="modalBackdrop" *ngIf="showCvModal" (click)="closeCvModal()" role="dialog" aria-modal="true"
+  aria-labelledby="cv-modal-title">
+  <div class="modal" (click)="$event.stopPropagation()">
+    <h2 id="cv-modal-title">¿En qué idioma te gustaría descargar el CV?</h2>
 
     <div class="modalButtons">
-      <button (click)="downloadCv('es')">Español </button>
-      <button (click)="downloadCv('en')">Ingles </button>
+      <button type="button" (click)="downloadCv('es')">Español</button>
+      <button type="button" (click)="downloadCv('en')">Inglés</button>
     </div>
 
-    <button class="closeBtn" (click)="closeCvModal()">Cancelar</button>
+    <button type="button" class="closeBtn" (click)="closeCvModal()">Cancelar</button>
   </div>
 </div>

@@ -1,19 +1,24 @@
-<section class="sectionEstudios" id="sectionEstudios">
-    <h2 class="titleEstudios">Estudios</h2>
-    <div class="contenidoEstudios">
-        <div class="carousel-container-estudios">
-            <!-- Elementos del carrusel -->
-            <div *ngFor="let itemEstudio of carouselItemsEstudio; let i = index" class="carousel-item-estudios"
-                [class.active]="i === currentIndex"
-                [ngStyle]="{ 'transform': 'translateX(' + (-currentIndex * 100) + '%)' }">
-                <h3>{{ itemEstudio.title }}</h3>
-                <p>{{ itemEstudio.institution }}</p>
-                <p>{{ itemEstudio.duration }}</p>
-                <h5>{{ itemEstudio.description }}</h5>
-            </div>
-        </div>
-        <!-- Botones de navegación -->
-        <button class="prev-estudios" (click)="moveCarousel(-1)">&#10094;</button>
-        <button class="next-estudios" (click)="moveCarousel(1)">&#10095;</button>
+<!-- Ventana interactiva estilo Símbolo del sistema para Estudios -->
+<app-terminal-window windowId="sectionEstudios" tabTitle="Estudios" commandHint="C:\> estudios">
+  <div class="estudios-header">
+    <h2 class="terminal-title" style="--title-width: 8.6ch; --steps: 8;">Estudios</h2>
+    <span class="slide-counter" aria-live="polite">
+      {{ currentIndex + 1 }} / {{ carouselItemsEstudio.length }}
+    </span>
+  </div>
+
+  <div class="contenidoEstudios">
+    <div class="carousel-container-estudios">
+      <article *ngFor="let itemEstudio of carouselItemsEstudio; let i = index" class="carousel-item-estudios"
+        [class.active]="i === currentIndex" [ngStyle]="{ transform: 'translateX(' + (-currentIndex * 100) + '%)' }">
+        <h3>{{ itemEstudio.title }}</h3>
+        <p class="estudio-institution">{{ itemEstudio.institution }}</p>
+        <p class="estudio-duration">{{ itemEstudio.duration }}</p>
+        <p class="estudio-description">{{ itemEstudio.description }}</p>
+      </article>
     </div>
-</section>
+
+    <button type="button" class="prev-estudios" (click)="moveCarousel(-1)" aria-label="Estudio anterior">&#10094;</button>
+    <button type="button" class="next-estudios" (click)="moveCarousel(1)" aria-label="Estudio siguiente">&#10095;</button>
+  </div>
+</app-terminal-window>
