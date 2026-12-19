@@ -30,39 +30,46 @@ export class ExperienciaComponent {
   /** Listado de experiencias relevantes en orden cronológico/destacado. */
   carouselItemsExperiencia: ExperienciaItem[] = [
     {
-      title: 'Workshop Leader · Taller de Programación',
-      institution: 'TUMO Buenos Aires · Febrero - Diciembre',
-      page: '',
+      title: 'Desarrollador Web Freelance · ArCo Estudio Web',
+      institution: 'Emprendimiento de Diseño Web y Comunicación · Dic 2026 – Actualidad',
+      page: 'https://arcoestudioweb.com',
       description:
-        'A cargo de la enseñanza y acompañamiento de conceptos fundamentales de programación utilizando JavaScript y librerías creativas como Turtle.js y p5.js, guiando a estudiantes en la resolución de desafíos prácticos y el desarrollo de proyectos interactivos.'
+        'Diseño y desarrollo de soluciones web a medida para PyMEs, comercios locales y profesionales independientes, con foco en claridad, rendimiento móvil (imágenes WebP, CSS modular), selectores dinámicos y flujos de contacto orientados a consultas comerciales.'
     },
     {
-      title: 'Landing Page Tintico',
-      institution: 'Cafetería de especialidad Tintico · Palermo Soho, CABA',
-      page: 'https://tinticocafeteria.github.io/Tintico/',
+      title: 'Landing Page Carlitos Performance',
+      institution: 'Taller especializado en servicios electromecánicos · Paternal, CABA · Ago – Sep 2025',
+      page: 'https://tallercarlitosperformance.github.io/carlitosperformance/',
       description:
-        'Sitio web multi-idioma (español, inglés y portugués) desarrollado con HTML5, CSS3, Bootstrap y JavaScript. Cuenta con menú interactivo por categorías, diseño responsivo optimizado para dispositivos móviles, gestión de versiones con Git y despliegue en GitHub Pages.'
-    },
-    {
-      title: 'Landing Page El Ingeniero C&L',
-      institution: 'Ferretería y materiales para la construcción · Armenia, Colombia',
-      page: 'https://elingenierocyl.github.io/ferreteria/',
-      description:
-        'Plataforma comercial desarrollada con HTML5, CSS3, Bootstrap y JavaScript. Organizada por líneas de producto con cotizador prearmado a WhatsApp, diseño responsivo, redacción adaptada al mercado colombiano y control de versiones con Git.'
+        'Desarrollo del sitio web oficial para Carlitos Performance, un taller mecánico multimarca con más de dos décadas de trayectoria. Implementado con HTML5, CSS3 y JavaScript, integrando detalle de servicios, Google Maps y turnero prearmado a WhatsApp.'
     },
     {
       title: 'Landing Page M. Rubio Topografía',
-      institution: 'Empresa especializada en servicios topográficos · Florencia, Colombia',
+      institution: 'Empresa especializada en servicios topográficos · Florencia, Colombia · Jun – Jul 2025',
       page: 'https://mrtopografia.github.io/MRTopografia/',
       description:
         'Diseño y desarrollo del sitio institucional para M. Rubio Topografía, empresa especializada en topografía, geodesia y vuelos con drones. Incluye galería filtrable de proyectos reales, diseño responsivo y formulario híbrido de contacto (EmailJS y WhatsApp).'
     },
     {
-      title: 'Landing Page Carlitos Performance',
-      institution: 'Taller especializado en servicios electromecánicos · Paternal, CABA',
-      page: 'https://tallercarlitosperformance.github.io/carlitosperformance/',
+      title: 'Landing Page El Ingeniero C&L',
+      institution: 'Ferretería y materiales para la construcción · Armenia, Colombia · Ene – Feb 2025',
+      page: 'https://elingenierocyl.github.io/ferreteria/',
       description:
-        'Desarrollo del sitio web oficial para Carlitos Performance, un taller mecánico multimarca con más de dos décadas de trayectoria. Implementado con HTML5, CSS3 y JavaScript, integrando detalle de servicios, Google Maps y turnero prearmado a WhatsApp.'
+        'Plataforma comercial desarrollada con HTML5, CSS3, Bootstrap y JavaScript. Organizada por líneas de producto con cotizador prearmado a WhatsApp, diseño responsivo, redacción adaptada al mercado colombiano y control de versiones con Git.'
+    },
+    {
+      title: 'Landing Page Tintico',
+      institution: 'Cafetería de especialidad Tintico · Palermo Soho, CABA · Dic 2023 – Abr 2025',
+      page: 'https://tinticocafeteria.github.io/Tintico/',
+      description:
+        'Sitio web multi-idioma (español, inglés y portugués) desarrollado con HTML5, CSS3, Bootstrap y JavaScript. Cuenta con menú interactivo por categorías, diseño responsivo optimizado para dispositivos móviles, gestión de versiones con Git y despliegue en GitHub Pages.'
+    },
+    {
+      title: 'Docente · Talleres de Programación en JavaScript',
+      institution: 'Talleres prácticos de programación · Feb – Dic 2026',
+      page: '',
+      description:
+        'Dictado de talleres prácticos de 2 horas en JavaScript en dos niveles: fundamentos (variables globales/locales, condicionales, operadores, Math, funciones y setTimeout/setInterval) con proyecto final en turtle.js, y Programación Orientada a Objetos (arrays, objetos e instanciación) con desarrollo de videojuegos en p5.js.'
     }
   ];
 

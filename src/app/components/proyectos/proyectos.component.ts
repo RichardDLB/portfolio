@@ -30,6 +30,20 @@ export class ProyectosComponent {
   /** Listado de proyectos destacados y académicos. */
   carouselItemsProyectos: ProyectoItem[] = [
     {
+      title: 'API REST de Productos (Node.js + Express)',
+      institution: 'Proyecto Final Back-End · Talento Tech · Dic 2026',
+      page: 'https://github.com/RichardDLB/BackEnd-Node.js-Express-TalentoTech',
+      description:
+        'API REST para administración de catálogo de productos en Firebase Firestore, estructurada en capas (routes, controllers, services, models y middlewares), con autenticación JWT (Bearer Token), cifrado con bcryptjs y despliegue productivo en Vercel (backend-nodejs-express-talentotech.vercel.app).'
+    },
+    {
+      title: 'E-commerce Web SPA (React 19 + Vite)',
+      institution: 'Proyecto Final React JS · Talento Tech · Jul 2026',
+      page: 'https://richarddlb.github.io/Ecommerce-React-Js-Talento-Tech/',
+      description:
+        'Tienda online interactiva desarrollada con React 19, Vite, React Router y Firebase. Aplica componentes reutilizables, manejo de estado del carrito, navegación SPA y despliegue continuo en GitHub Pages.'
+    },
+    {
       title: 'ArCo Estudio Web',
       institution: 'Emprendimiento · Diseño Web y Comunicación',
       page: 'https://arcoestudioweb.com',
@@ -44,11 +58,11 @@ export class ProyectosComponent {
         'Desarrollo frontend responsivo del módulo de consulta inteligente y barra de búsqueda interactiva. Construido con React 19, Vite, Tailwind CSS, MapLibre GL y el sistema de diseño oficial Obelisco V2 del Gobierno de la Ciudad de Buenos Aires.'
     },
     {
-      title: 'Trabajo Práctico Final Integrador',
+      title: 'Trabajo Práctico Final Integrador · Obras Urbanas GCBA',
       institution: 'Desarrollo de Sistemas Orientados a Objetos · IFTS N°18',
       page: 'https://github.com/RichardDLB/Trabajo-Practico-Final-Integrador-POO',
       description:
-        'Sistema de gestión de obras urbanas del GCBA desarrollado con programación orientada a objetos en Python. Incluye importación de datasets desde archivos CSV, limpieza y normalización de datos, y persistencia de objetos con ORM Peewee en una base de datos SQLite.'
+        'Sistema de gestión de obras urbanas del GCBA desarrollado en equipo con programación orientada a objetos en Python. Incluye importación de datasets desde archivos CSV, limpieza y normalización de datos con Pandas/NumPy, y persistencia con ORM Peewee en SQLite.'
     },
     {
       title: 'Portfolio Web Full Stack',

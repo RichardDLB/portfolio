@@ -8,7 +8,7 @@ import { Component, OnDestroy, OnInit } from '@angular/core';
 export class BannerComponent implements OnInit, OnDestroy {
   isAnimating: boolean = true; // Activa la animación
   currentText: string = ''; // Texto que se mostrará progresivamente
-  fullTexts: string[] = ['Richard López', 'Software Developer', 'Lic. en Comunicación']; // Textos completos
+  fullTexts: string[] = ['Richard López', 'Frontend Developer', 'Software Developer', 'Lic. en Comunicación']; // Textos completos
   currentIndex: number = 0; // Índice del texto actual
   typingSpeed: number = 100; // Velocidad de la animación (en milisegundos)
   eraseSpeed: number = 50; // Velocidad para borrar el texto (en milisegundos)

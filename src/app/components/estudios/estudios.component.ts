@@ -32,7 +32,7 @@ export class EstudiosComponent {
     {
       title: 'Tecnicatura Superior en Desarrollo de Software',
       institution: 'Instituto de Formación Técnico Superior IFTS N°18 (CABA)',
-      duration: 'Último año en curso',
+      duration: '2024 – En curso · Último año (6 materias restantes)',
       description:
         'Formación orientada al diseño detallado, construcción, verificación unitaria, depuración, optimización y mantenimiento de sistemas de software, bases de datos, análisis de requerimientos y modelado de sistemas (UML).'
     },
@@ -42,6 +42,55 @@ export class EstudiosComponent {
       duration: 'Finalizado · 2012',
       description:
         'Licenciado en Comunicación Social y Periodismo, con énfasis en comunicación organizacional. Gestión estratégica de comunicación, manejo de medios y relaciones públicas en entornos corporativos e institucionales.'
+    },
+    {
+      title: 'Back-End / Node.js (80 hs)',
+      institution: 'Talento Tech · Ministerio de Educación (CABA)',
+      duration: 'Finalizado · Diciembre 2026',
+      description:
+        'Desarrollo de servicios backend y APIs REST con Node.js y Express aplicando arquitectura en capas, autenticación con JWT, cifrado de credenciales, persistencia en Firebase Firestore y despliegue productivo en Vercel.'
+    },
+    {
+      title: 'Innova Lab · Laboratorio de Innovación Tecnológica',
+      institution: 'Agencia de Habilidades para el Futuro · Ministerio de Educación (CABA)',
+      duration: 'Finalizado · Diciembre 2026',
+      description:
+        'Participación en el laboratorio de innovación tecnológica enfocado en el desarrollo colaborativo de soluciones digitales, prototipado ágil y aplicación práctica de tecnologías modernas.'
+    },
+    {
+      title: 'React JS (80 hs)',
+      institution: 'Talento Tech · Ministerio de Educación (CABA)',
+      duration: 'Finalizado · Julio 2026',
+      description:
+        'Desarrollo de aplicaciones web SPA con React, Vite, componentes reutilizables, manejo de estado, enrutamiento con React Router, integración con Firebase y despliegue en GitHub Pages.'
+    },
+    {
+      title: 'Figma · Diseño de Interfaces',
+      institution: 'Talento Tech · Ministerio de Educación (CABA)',
+      duration: 'Finalizado · Febrero 2026',
+      description:
+        'Formación sincrónica en prototipado, diseño de interfaces de usuario (UI), componentes reutilizables y flujo de trabajo entre diseño y desarrollo frontend con Figma.'
+    },
+    {
+      title: 'Introducción a la Inteligencia Artificial',
+      institution: 'Talento Tech · Ministerio de Educación (CABA)',
+      duration: 'Finalizado · 2026',
+      description:
+        'Fundamentos de Inteligencia Artificial, modelos generativos y criterios prácticos para integrar herramientas de IA en flujos de trabajo de desarrollo y productividad.'
+    },
+    {
+      title: 'GitHub: Armá tu perfil profesional',
+      institution: 'Talento Tech · Ministerio de Educación (CABA)',
+      duration: 'Finalizado · Noviembre 2025',
+      description:
+        'Taller práctico orientado a documentación técnica de repositorios, buenas prácticas en GitHub y presentación profesional de proyectos de software.'
+    },
+    {
+      title: 'Power BI',
+      institution: 'Santander Open Academy',
+      duration: 'Finalizado · Septiembre 2025',
+      description:
+        'Introducción al análisis y visualización de datos con Power BI para la construcción de tableros interactivos y reportes orientados a la toma de decisiones.'
     },
     {
       title: 'JavaScript Essentials 1 (JSE)',
