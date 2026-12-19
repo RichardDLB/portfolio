@@ -35,7 +35,7 @@ export class ContactoComponent {
   private readonly emailJsPublicKey = 'P0G6z1NU3pYz5QSV9';
 
   constructor() {
-    emailjs.init(this.emailJsPublicKey);
+    emailjs.init({ publicKey: this.emailJsPublicKey });
   }
 
   /**

@@ -84,8 +84,10 @@ export class NavComponent {
 
     const link = document.createElement('a');
     link.href = url;
-    link.download = lang === 'es' ? 'Richard_CV_ES.pdf' : 'Richard_CV_EN.pdf';
+    link.download = lang === 'es' ? 'CV_Richard_Lopez_ES.pdf' : 'CV_Richard_Lopez_EN.pdf';
+    document.body.appendChild(link);
     link.click();
+    link.remove();
 
     this.closeCvModal();
   }
