@@ -48,14 +48,21 @@ export class ProyectosComponent {
       institution: 'Emprendimiento · Diseño Web y Comunicación',
       page: 'https://arcoestudioweb.com',
       description:
-        'Sitio web oficial desarrollado a medida con HTML5, CSS3 y JavaScript. Incluye selector dinámico de moneda (ARS/USD), preselección de planes, formulario prearmado a WhatsApp, optimización de imágenes en formato WebP y despliegue en dominio propio con DNS y HTTPS.'
+        'Sitio web oficial desarrollado a medida con HTML5, CSS3, JavaScript y Schema.org JSON-LD. Incluye selector dinámico de moneda (ARS/USD), preselección de planes, cotizador prearmado a WhatsApp, imágenes WebP y dominio propio con DNS y HTTPS.'
     },
     {
       title: 'Habilitación Inteligente',
-      institution: 'Proyecto Web Frontend · GCBA / TecBA',
+      institution: 'Innova Lab 2026 (Equipo N° 20) · GCBA / Talento Tech',
       page: 'https://habilitacioninteligente.vercel.app/',
       description:
-        'Desarrollo frontend responsivo del módulo de consulta inteligente y barra de búsqueda interactiva. Construido con React 19, Vite, Tailwind CSS, MapLibre GL y el sistema de diseño oficial Obelisco V2 del Gobierno de la Ciudad de Buenos Aires.'
+        'Seleccionado entre 12 de 30 equipos para el Demo Day en el Auditorio Uspallata y publicado en innovalab.bue.edu.ar. Rol principal en Frontend (React 19, Vite, Tailwind CSS, MapLibre GL Ciudad 3D y Obelisco V2), más aportes en Backend y video de presentación con IA generativa.'
+    },
+    {
+      title: 'TAR Aula (App de escritorio macOS)',
+      institution: 'Automatización de aulas · TUMO Núñez · Electron + SSH',
+      page: '',
+      description:
+        'Aplicación de escritorio desarrollada en equipo de 3 personas con Electron 43 y ssh2 para controlar aulas de Macs desde una sola pantalla: silenciar audio, limpiar escritorios, abrir aplicaciones y reiniciar equipos de forma remota y segura.'
     },
     {
       title: 'Trabajo Práctico Final Integrador · Obras Urbanas GCBA',

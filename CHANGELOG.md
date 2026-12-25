@@ -5,6 +5,22 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ---
 
+## [2026-12-25] — Actualización de proyectos y certificaciones
+
+### Actualizado
+* **`ProyectosComponent`:**
+  * Sumado el proyecto **`TAR Aula (App de escritorio macOS)`** (Electron 43 + SSH2, automatización de aulas en TUMO Núñez, equipo de 3 personas).
+  * Enriquecida la tarjeta de **`Habilitación Inteligente`** con el hito oficial de **Innova Lab 2026** (Equipo N° 20, seleccionado entre 12 de 30 equipos para el Demo Day en el Auditorio Uspallata, `innovalab.bue.edu.ar`, Ciudad 3D, aportes en Backend y video con IA generativa).
+  * Actualizada la descripción de **`ArCo Estudio Web`** incluyendo `Schema.org JSON-LD`.
+* **`EstudiosComponent`:**
+  * Actualizado **`Innova Lab 2026 · 2.ª Edición`** con detalles de duración (13 semanas, Scrum) y hito del Demo Day.
+  * Agregado ID de credencial (`OA-2025-0917001728747`) y carga horaria (`8 hs`) en **Power BI (Santander Open Academy)**.
+  * Precisadas las fechas oficiales de **Introducción a la IA** (`Diciembre 2025`), **JavaScript Essentials 1** (`Marzo 2024`), **Full Stack Java** (`Enero 2024`) e **IT Bootcamp Diseño Web** (`64 hs · Noviembre 2023`).
+* **CV descargables (`src/assets/docs/`):**
+  * Reemplazados `richardCVEsp.pdf` (`120,125 bytes`) y `richardCVEng.pdf` (`118,762 bytes`) con las versiones actualizadas del 25/12/2026 (1 página A4 cada una).
+
+---
+
 ## [Unreleased] — Rama `fix/rediseno-portfolio`
 
 ### Agregado

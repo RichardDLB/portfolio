@@ -51,11 +51,11 @@ export class EstudiosComponent {
         'Desarrollo de servicios backend y APIs REST con Node.js y Express aplicando arquitectura en capas, autenticación con JWT, cifrado de credenciales, persistencia en Firebase Firestore y despliegue productivo en Vercel.'
     },
     {
-      title: 'Innova Lab · Laboratorio de Innovación Tecnológica',
+      title: 'Innova Lab 2026 · 2.ª Edición',
       institution: 'Agencia de Habilidades para el Futuro · Ministerio de Educación (CABA)',
-      duration: 'Finalizado · Diciembre 2026',
+      duration: 'Finalizado · Diciembre 2026 (13 semanas)',
       description:
-        'Participación en el laboratorio de innovación tecnológica enfocado en el desarrollo colaborativo de soluciones digitales, prototipado ágil y aplicación práctica de tecnologías modernas.'
+        'Laboratorio interdisciplinario bajo metodologías ágiles (Scrum). Integré el Equipo N° 20 desarrollando Habilitación Inteligente — seleccionado entre 12 de 30 equipos para el Demo Day en el Auditorio Uspallata (GCBA) y publicado en innovalab.bue.edu.ar.'
     },
     {
       title: 'React JS (80 hs)',
@@ -74,7 +74,7 @@ export class EstudiosComponent {
     {
       title: 'Introducción a la Inteligencia Artificial',
       institution: 'Talento Tech · Ministerio de Educación (CABA)',
-      duration: 'Finalizado · 2026',
+      duration: 'Finalizado · Diciembre 2025',
       description:
         'Fundamentos de Inteligencia Artificial, modelos generativos y criterios prácticos para integrar herramientas de IA en flujos de trabajo de desarrollo y productividad.'
     },
@@ -86,30 +86,30 @@ export class EstudiosComponent {
         'Taller práctico orientado a documentación técnica de repositorios, buenas prácticas en GitHub y presentación profesional de proyectos de software.'
     },
     {
-      title: 'Power BI',
-      institution: 'Santander Open Academy',
+      title: 'Power BI (8 hs)',
+      institution: 'Santander Open Academy · ID: OA-2025-0917001728747',
       duration: 'Finalizado · Septiembre 2025',
       description:
-        'Introducción al análisis y visualización de datos con Power BI para la construcción de tableros interactivos y reportes orientados a la toma de decisiones.'
+        'Introducción al análisis y visualización de datos con Power BI (2 módulos y autoevaluación) para la construcción de tableros interactivos y reportes orientados a la toma de decisiones.'
     },
     {
       title: 'JavaScript Essentials 1 (JSE)',
       institution: 'Cisco Networking Academy®',
-      duration: 'Finalizado · 2024',
+      duration: 'Finalizado · Marzo 2024',
       description:
         'Formación en fundamentos de JavaScript, estructuras de datos, funciones y lógica de programación orientada al desarrollo web moderno.'
     },
     {
       title: 'Full Stack Java',
       institution: 'Codo a Codo 4.0 (GCBA)',
-      duration: 'Finalizado · 2023',
+      duration: 'Finalizado · Enero 2024',
       description:
         'Desarrollo web Full Stack con Java, bases de datos relacionales y buenas prácticas para el diseño e implementación de aplicaciones web.'
     },
     {
-      title: 'IT Bootcamp Diseño Web',
+      title: 'IT Bootcamp Diseño Web (64 hs)',
       institution: 'Alkemy',
-      duration: 'Finalizado · 2023',
+      duration: 'Finalizado · Noviembre 2023',
       description:
         'Entrenamiento práctico en maquetación y diseño web responsivo con foco en usabilidad, experiencia de usuario y trabajo colaborativo.'
     },
