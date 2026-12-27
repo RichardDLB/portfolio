@@ -5,6 +5,15 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ---
 
+## [2026-12-27] — Refactor Full-Stack Argentina Programa y certificaciones Google AI
+
+### Actualizado
+* **`ProyectosComponent`:** actualizada la tarjeta de **`Portfolio Web Full Stack (Refactor 2026)`** (`arproback` / `arprofront`, Java 17, Spring Boot 2.7, Swagger UI, JWT `ROLE_ADMIN`, `AuthGuard`, `GlobalExceptionHandler`, Docker y seed 2026).
+* **`EstudiosComponent`:** sumada la tarjeta **`Google AI: Gemini, GenAI y Agentes con ADK`** (4 certificaciones de Google, Diciembre 2026).
+* **CV descargables (`src/assets/docs/`):** actualizados `richardCVEsp.pdf` y `richardCVEng.pdf` con las certificaciones de Google AI y `#YoProgramo`.
+
+---
+
 ## [2026-12-25] — Actualización de proyectos y certificaciones
 
 ### Actualizado

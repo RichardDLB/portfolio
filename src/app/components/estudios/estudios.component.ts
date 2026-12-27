@@ -58,6 +58,13 @@ export class EstudiosComponent {
         'Laboratorio interdisciplinario bajo metodologías ágiles (Scrum). Integré el Equipo N° 20 desarrollando Habilitación Inteligente — seleccionado entre 12 de 30 equipos para el Demo Day en el Auditorio Uspallata (GCBA) y publicado en innovalab.bue.edu.ar.'
     },
     {
+      title: 'Google AI: Gemini, GenAI y Agentes con ADK',
+      institution: 'Google (4 certificaciones)',
+      duration: 'Finalizado · Diciembre 2026',
+      description:
+        'Ruta de formación en IA generativa y agentes: Introduction to Generative AI, Create Your First Gemini Application, Enterprise Agents and Use Cases y Build Your First Agent with Agent Development Kit (ADK).'
+    },
+    {
       title: 'React JS (80 hs)',
       institution: 'Talento Tech · Ministerio de Educación (CABA)',
       duration: 'Finalizado · Julio 2026',
