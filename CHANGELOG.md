@@ -5,6 +5,19 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ---
 
+## [2026-12-28] — Posicionamiento, nueva sección Certificaciones y orden de Experiencia
+
+### Agregado
+* **`CertificacionesComponent` (`#sectionCertificaciones`):** nueva ventana independiente estilo terminal con las 13 certificaciones, constancias y programas de formación continua (incluida la ruta **Google AI** de diciembre 2026), enlazada desde `NavComponent` y registrada en `WindowManagerService`.
+
+### Actualizado
+* **`BannerComponent`:** posicionamiento actualizado a **`Desarrollador de Software`** (texto animado y presentación) destacando calidad técnica, diseño, UX y comunicación clara.
+* **`EstudiosComponent`:** ahora muestra exclusivamente la formación académica formal (**Tecnicatura Superior en Desarrollo de Software · IFTS N°18** y **Licenciatura en Comunicación Social y Periodismo · Univ. del Quindío**).
+* **`ExperienciaComponent`:** incorporada **`Habilitación Inteligente · Innova Lab 2026`** inmediatamente después de las landing pages y ubicado **`Workshop Leader · TUMO Buenos Aires`** al cierre de la sección.
+* **`ProyectosComponent`:** renombrada la tarjeta a **`Portfolio Web Full Stack`** y enlazada directamente a la interfaz desplegada **`https://arprofront.web.app/`**.
+
+---
+
 ## [2026-12-27] — Refactor Full-Stack Argentina Programa y certificaciones Google AI
 
 ### Actualizado

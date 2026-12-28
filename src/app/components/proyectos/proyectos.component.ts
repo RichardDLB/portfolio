@@ -72,11 +72,11 @@ export class ProyectosComponent {
         'Sistema de gestión de obras urbanas del GCBA desarrollado en equipo con programación orientada a objetos en Python. Incluye importación de datasets desde archivos CSV, limpieza y normalización de datos con Pandas/NumPy, y persistencia con ORM Peewee en SQLite.'
     },
     {
-      title: 'Portfolio Web Full Stack (Refactor 2026)',
-      institution: 'Argentina Programa 4.0 · #YoProgramo · Spring Boot + Angular',
-      page: 'https://github.com/RichardDLB/arproback',
+      title: 'Portfolio Web Full Stack',
+      institution: 'Proyecto Final · Argentina Programa 4.0 · #YoProgramo',
+      page: 'https://arprofront.web.app/',
       description:
-        'Aplicación Full-Stack CRUD con autenticación JWT stateless (ROLE_ADMIN), Angular 15 + TypeScript (AuthGuard, Interceptor HTTP, environments, estados de carga/error) y API REST en Java 17 + Spring Boot 2.7 (Swagger UI, @Valid, GlobalExceptionHandler, Docker y seed SQL 2026 en MySQL 8). Repos: arproback y arprofront. Demo frontend: https://arprofront.web.app/.'
+        'Aplicación web Full Stack con autenticación JWT stateless, panel CRUD protegido para administrador y perfiles dinámicos. Frontend en Angular + TypeScript (Firebase Hosting) conectado a una API REST en Java 17 + Spring Boot con MySQL, Swagger UI y despliegue en Render.'
     }
   ];
 

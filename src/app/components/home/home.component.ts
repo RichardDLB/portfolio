@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { NavComponent } from '../nav/nav.component';
 import { BannerComponent } from '../banner/banner.component';
 import { EstudiosComponent } from '../estudios/estudios.component';
+import { CertificacionesComponent } from '../certificaciones/certificaciones.component';
 import { ExperienciaComponent } from '../experiencia/experiencia.component';
 import { ProyectosComponent } from '../proyectos/proyectos.component';
 import { ContactoComponent } from '../contacto/contacto.component';
@@ -20,6 +21,7 @@ import { WindowDockComponent } from '../window-dock/window-dock.component';
     NavComponent,
     BannerComponent,
     EstudiosComponent,
+    CertificacionesComponent,
     ExperienciaComponent,
     ProyectosComponent,
     ContactoComponent,

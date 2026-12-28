@@ -1,0 +1,24 @@
+<!-- Ventana interactiva estilo Símbolo del sistema para Certificaciones -->
+<app-terminal-window windowId="sectionCertificaciones" tabTitle="Certificaciones" commandHint="C:\> certificaciones">
+  <div class="estudios-header">
+    <h2 class="terminal-title" style="--title-width: 15.8ch; --steps: 15;">Certificaciones</h2>
+    <span class="slide-counter" aria-live="polite">
+      {{ currentIndex + 1 }} / {{ carouselItemsCertificaciones.length }}
+    </span>
+  </div>
+
+  <div class="contenidoEstudios">
+    <div class="carousel-container-estudios">
+      <article *ngFor="let item of carouselItemsCertificaciones; let i = index" class="carousel-item-estudios"
+        [class.active]="i === currentIndex" [ngStyle]="{ transform: 'translateX(' + (-currentIndex * 100) + '%)' }">
+        <h3>{{ item.title }}</h3>
+        <p class="estudio-institution">{{ item.institution }}</p>
+        <p class="estudio-duration">{{ item.duration }}</p>
+        <p class="estudio-description">{{ item.description }}</p>
+      </article>
+    </div>
+
+    <button type="button" class="prev-estudios" (click)="moveCarousel(-1)" aria-label="Certificación anterior">&#10094;</button>
+    <button type="button" class="next-estudios" (click)="moveCarousel(1)" aria-label="Certificación siguiente">&#10095;</button>
+  </div>
+</app-terminal-window>

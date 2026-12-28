@@ -65,8 +65,15 @@ export class ExperienciaComponent {
         'Sitio web multi-idioma (español, inglés y portugués) desarrollado con HTML5, CSS3, Bootstrap y JavaScript. Cuenta con menú interactivo por categorías, diseño responsivo optimizado para dispositivos móviles, gestión de versiones con Git y despliegue en GitHub Pages.'
     },
     {
-      title: 'Docente · Talleres de Programación en JavaScript',
-      institution: 'Talleres prácticos de programación · Feb – Dic 2026',
+      title: 'Habilitación Inteligente · Innova Lab 2026',
+      institution: 'Equipo N° 20 · GCBA / Talento Tech · Demo Day Auditorio Uspallata · 2026',
+      page: 'https://habilitacioninteligente.vercel.app/',
+      description:
+        'Aplicación seleccionada entre 12 de 30 equipos para el Demo Day en el Auditorio Uspallata y publicada en innovalab.bue.edu.ar. Rol principal en Frontend (React 19, Vite, Tailwind CSS, MapLibre GL Ciudad 3D y Obelisco V2), con aportes en Backend y realización del video de presentación con IA generativa.'
+    },
+    {
+      title: 'Workshop Leader · Talleres de Programación en JavaScript',
+      institution: 'TUMO Buenos Aires · Feb – Dic 2026',
       page: '',
       description:
         'Dictado de talleres prácticos de 2 horas en JavaScript en dos niveles: fundamentos (variables globales/locales, condicionales, operadores, Math, funciones y setTimeout/setInterval) con proyecto final en turtle.js, y Programación Orientada a Objetos (arrays, objetos e instanciación) con desarrollo de videojuegos en p5.js.'
